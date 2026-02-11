@@ -20,23 +20,24 @@ function ParDeBarreiras(altura, abertura, x) {
 
     this.superior = new Barreira(true)
     this.inferior = new Barreira(false)
-
+    
     this.elemento.appendChild(this.superior.elemento)
     this.elemento.appendChild(this.inferior.elemento)
 
     this.sortearAbertura = () => {
         const alturaSuperior = Math.random() * (altura - abertura)
-        const alturaInferir = altura - abertura - alturaSuperior
+        const alturaInferior = altura - abertura - alturaSuperior
         this.superior.setAltura(alturaSuperior)
-        this.inferior.setAltura(alturaInferir)
+        this.inferior.setAltura(alturaInferior)
 
         this.getX = () => parseInt(this.elemento.style.left.split('px')[0])
         this.setX = x => this.elemento.style.left = `${x}px`
         this.getLargura = () => this.elemento.clientWidth
+    
     }
-
+    
     this.sortearAbertura()
-    this.setX()
+    this.setX(x)
 }
 
 function Barreiras(altura, largura, abertura, espaco, notificarPonto) {
@@ -54,7 +55,7 @@ function Barreiras(altura, largura, abertura, espaco, notificarPonto) {
 
             if (par.getX() < -par.getLargura()) {
                 par.setX(par.getX() + espaco * this.pares.length)
-                par.sortearAbertura()  
+                par.sortearAbertura()
             }
 
             const meio = largura / 2
@@ -77,8 +78,8 @@ function Passaro(alturaJogo) {
     window.onkeydown = e => voando = true
     window.onkeyup = e => voando = false
 
-    this.animar = e => {
-        const novoY = this.getY() + (voando? 8 : -5)
+    this.animar = () => {
+        const novoY = this.getY() + (voando ? 8 : -5)
         const alturaMaxima = alturaJogo - this.elemento.clientHeight
 
         if (novoY <0) {
@@ -89,6 +90,7 @@ function Passaro(alturaJogo) {
             this.setY(novoY)
         }
     }
+
     this.setY(alturaJogo / 2)
 }
 
@@ -110,16 +112,15 @@ function estaoSobrepostos(elementoA, elementoB) {
     const vertical = a.top + a.height >= b.top
         && b.top + b.height >= a.top
     return horizontal && vertical
-
 }
 
 function colidiu(passaro, barreiras) {
     let colidiu = false
-    barreiras.pares.forEach(ParDeBarreiras => {
+    barreiras.pares.forEach(parDeBarreiras => {
         if(!colidiu) {
-            const superior = ParDeBarreiras.superior.elemento
-            const inferior = ParDeBarreiras.inferior.elemento
-            colidiu = estaoSobrepostos(passaro.elemento, superior)
+            const superior = parDeBarreiras.superior.elemento
+            const inferior = parDeBarreiras.inferior.elemento
+            colidiu = estaoSobrepostos(passaro.elemento, superior) 
                 || estaoSobrepostos(passaro.elemento, inferior)
         }
     })
