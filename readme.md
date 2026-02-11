@@ -56,6 +56,7 @@ cd FLAPPY-BIRD
 ### Creditos
 
 Projeto base proposto pelo professor **Leonardo Moura Leitão**.
+
 Implementação e adaptações feitas por **Gabriel Terra**.
 
 
