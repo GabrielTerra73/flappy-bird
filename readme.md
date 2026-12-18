@@ -1,69 +1,72 @@
-# Flappy Bird - JavaScript (DOM)
+<h1 align="center">Flappy Bird — JavaScript (DOM)</h1>
 
-Este projeto é uma recriação do jogo Flappy Bird, desenvolvido utilizando **HTML**, **CSS** e **JavaScript** puro, com foco em manipulação da *DOM*, lógica de programação e orientação a objetos com funções construtoras.
+<p align="center">
+  Recriação do Flappy Bird com HTML, CSS e JavaScript puro, focada em manipulação da DOM, lógica de programação e orientação a objetos com funções construtoras.
+</p>
 
-Projeto originalmente proposto pelo professor Leonardo Moura Leitão como exercício prático de manipulação da DOM.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-### Tecnologias Utilizadas
+<p align="center">
+  <img src="./img/flappy-bird-tl.png" alt="Demonstração do jogo" width="600" />
+</p>
 
-* HTML5
-* CSS3
-* JavaScript (Vanilla JS)
-* Manipulação da DOM
-* Funções construtoras
-* Controle de eventos de teclado
-* Detecção de colisão
-* `setInterval` para game loop
+## Sobre
 
-### Conceitos Aplicados
+Projeto desenvolvido como exercício prático de manipulação da DOM, originalmente proposto pelo professor **Leonardo Moura Leitão**. O jogo é construído inteiramente via JavaScript, sem frameworks ou bibliotecas externas.
 
-* Criação dinâmica de elementos com `document.createElemen`
-* Manipulação de classes CSS via JS
-* Controle de posicionamento com `style`
-* Eventos de teclado (`keydown` e `keyup`)
-* Cálculo de colisão com `getBoundingClientRect`
-* Estruturação modular usando funções construtoras
-* Lógica de movimentação contínua (Game Loop)
+## Tecnologias
 
-### Como Jogar
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
 
-* Pressione qualquer tecla para fazer o pássaro subir.
-* Solte a tecla para o pássaro descer.
-* Evite colidir com as barreiras.
-* A cada barreira ultrapassada, você ganha 1 ponto.
-* O jogo termina ao ocorrer uma colisão.
+## Conceitos Aplicados
 
-### Como Executar o Projeto
+- Criação dinâmica de elementos com `document.createElement`
+- Manipulação de classes CSS via JavaScript
+- Controle de posicionamento com `element.style`
+- Eventos de teclado (`keydown` e `keyup`)
+- Detecção de colisão com `getBoundingClientRect`
+- Estruturação modular com funções construtoras
+- Game loop contínuo com `setInterval`
 
-1. Clone o repositório:
+## Como Jogar
 
-```
+| Ação | Resultado |
+|---|---|
+| Pressionar qualquer tecla | O pássaro sobe |
+| Soltar a tecla | O pássaro desce |
+| Passar por uma barreira | +1 ponto |
+| Colidir com uma barreira | Fim de jogo |
+
+## Como Executar
+
+```bash
 git clone https://github.com/GabrielTerra73/flappy-bird.git
+cd flappy-bird
 ```
 
-2. Acesse a pasta do projeto:
+Depois, abra o arquivo `index.html` no navegador.
 
-```
-cd FLAPPY-BIRD
-```
+## Melhorias Futuras
 
-3. Abra o arquivo `index.html` no navegador.
+- [ ] Tela de Game Over
+- [ ] Botões de Iniciar e Reiniciar
+- [ ] Sistema de ranking
+- [ ] Versão mobile com controle por toque
+- [ ] Efeitos sonoros
 
-### Demonstração
+## Créditos
 
-![Demo do jogo](./img/flappy-bird-tl.png)
+- Projeto base proposto pelo professor **Leonardo Moura Leitão**
+- Implementação e adaptações por **Gabriel Terra**
 
-### Creditos
-
-Projeto base proposto pelo professor **Leonardo Moura Leitão**.
-
-Implementação e adaptações feitas por **Gabriel Terra**.
-
-
-### Melhorias futuras
-
-* Adicionar tela de Game Over
-* Adicionar botão de Iniciar e Restart
-* Sistema de ranking
-* Versão mobile
-* Adicionar efeitos sonoros
+<p align="center">
+  <a href="https://github.com/GabrielTerra73">
+    <img src="https://img.shields.io/badge/GitHub-GabrielTerra73-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
